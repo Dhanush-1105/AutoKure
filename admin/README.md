@@ -1,0 +1,1 @@
+Admin dashboard routes, forms and templates will be added here in a later phase.
